@@ -1,0 +1,92 @@
+<!--HEAD-->
+<title>BriefReady</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="claude:search" content="BriefReady turns a vague client request pasted into a text box into a draft project brief. It marks each point as confirmed, unclear or missing, quotes the client's own words as evidence, builds an editable brief and deliverables checklist, and writes a prioritised list of questions to send back to the client. Freelancer and agency scoping tool, requirements review, brief generator.">
+<meta name="description" content="Paste a vague project request. Get a draft brief with confirmed requirements, unclear wording, missing decisions and the questions to ask the client.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<style>
+/*STYLE*/
+</style>
+<!--BODY-->
+<div class="wrap">
+  <header class="top">
+    <div class="brand">
+      <svg class="logo" viewBox="0 0 40 40" aria-hidden="true">
+        <rect width="40" height="40" rx="10" fill="#2f4ea2"/>
+        <rect x="9" y="10" width="22" height="20" rx="3" fill="#fff"/>
+        <circle cx="14" cy="16" r="2.2" fill="#2e9e5b"/><rect x="18.5" y="14.8" width="9" height="2.4" rx="1.2" fill="#b9c0dc"/>
+        <circle cx="14" cy="21" r="2.2" fill="#e0a21a"/><rect x="18.5" y="19.8" width="9" height="2.4" rx="1.2" fill="#b9c0dc"/>
+        <circle cx="14" cy="26" r="2.2" fill="#d6453b"/><rect x="18.5" y="24.8" width="9" height="2.4" rx="1.2" fill="#b9c0dc"/>
+      </svg>
+      <div>
+        <h1>BriefReady</h1>
+        <p>Paste a vague client request. See what is confirmed, what is unclear and what is missing, then send the client the right questions.</p>
+      </div>
+    </div>
+    <p class="privacy" id="privacy">The analysis runs in your browser and saves to this browser only. Only the optional AI button sends your text to an AI service.</p>
+  </header>
+
+  <ol class="steps" aria-label="How it works">
+    <li><b>1</b> Paste the client’s request</li>
+    <li><b>2</b> Review what is confirmed, unclear, missing or conflicting</li>
+    <li><b>3</b> Send the client the questions</li>
+    <li><b>4</b> Paste their reply and watch the brief fill in</li>
+  </ol>
+
+  <main class="app">
+    <section class="pane source" aria-labelledby="srcTitle">
+      <div class="pane-head">
+        <h2 id="srcTitle">Client request</h2>
+        <div class="seg" role="group" aria-label="Request view">
+          <button type="button" id="viewMarked" aria-pressed="true">Marked up</button>
+          <button type="button" id="viewEdit" aria-pressed="false">Edit or paste</button>
+        </div>
+      </div>
+      <div id="marked" class="marked" tabindex="0" aria-label="Request with quoted evidence highlighted"></div>
+      <textarea id="req" class="req" hidden spellcheck="false" aria-label="Client request text" placeholder="Paste the client's message here. For example: Build a modern website quickly for my bakery. It should look clean and professional..."></textarea>
+      <div class="legend" aria-label="Legend">
+        <span><mark class="m-ok">Confirmed</mark> stated in the request</span>
+        <span><mark class="m-warn">Unclear</mark> vague or open wording</span>
+      </div>
+      <div id="warn" class="warns" aria-live="polite"></div>
+      <p id="stale" class="stale" hidden>The text changed. Press Analyse request to update the results.</p>
+      <div class="actions">
+        <button type="button" id="analyse" class="btn primary">Analyse request</button>
+        <button type="button" id="ai" class="btn" title="Optional. Sends the request to an AI service to propose extra points. Every point must quote the request word for word or it is discarded.">Find more with AI</button>
+        <button type="button" id="clear" class="btn">Clear</button>
+      </div>
+      <p id="aiStatus" class="hint" role="status" aria-live="polite"></p>
+      <div class="samples" id="samples"><span>Try an example:</span></div>
+    </section>
+
+    <section class="pane out" aria-label="Results">
+      <div class="summary" id="summary"></div>
+      <div class="tabs" role="tablist" aria-label="Results" id="tabs"></div>
+      <div class="panel" id="panel" role="tabpanel"></div>
+    </section>
+  </main>
+  <p class="foot">Every Confirmed or Unclear point quotes your text. Anything the request does not say is left as To be confirmed. These are drafts: review and edit before sending to a client.</p>
+</div>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<div id="fallback" class="fallback" hidden role="dialog" aria-modal="true" aria-label="Copy text">
+  <div class="box">
+    <p>Copying is blocked in this view. Select the text below and press Ctrl+C (or Cmd+C).</p>
+    <textarea id="fallbackText" readonly aria-label="Text to copy"></textarea>
+    <div class="actions"><button type="button" class="btn primary" id="fallbackClose">Close</button></div>
+  </div>
+</div>
+<script>
+/*ENGINE*/
+</script>
+<script>
+/*CONFLICTS*/
+</script>
+<script>
+/*REPLIES*/
+</script>
+<script>
+/*AI*/
+</script>
+<script>
+/*APP*/
+</script>

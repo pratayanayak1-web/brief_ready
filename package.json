@@ -1,0 +1,13 @@
+{
+  "name": "briefready",
+  "version": "0.3.0",
+  "description": "Turns a vague project request into a draft brief: confirmed requirements, unclear wording, missing decisions, conflicts, a deliverables checklist and questions for the client. Client replies fill the brief in.",
+  "scripts": {
+    "build": "node build.js",
+    "test": "node --test test/*.test.js",
+    "eval:prompts": "node eval/run-eval.js prompts",
+    "eval:score": "node eval/run-eval.js score"
+  },
+  "license": "MIT",
+  "private": true
+}

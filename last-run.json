@@ -1,0 +1,1284 @@
+{
+ "totals": {
+  "rules": 125,
+  "proposed": 186,
+  "accepted": 131,
+  "rejected": 55,
+  "unverified": 0,
+  "missing": 0
+ },
+ "reasons": {
+  "Already found by the rules": 37,
+  "Duplicate of another AI point": 18
+ },
+ "detail": [
+  {
+   "n": "01",
+   "accepted": [
+    {
+     "kind": "goal",
+     "status": "confirmed",
+     "label": "Website for a bakery",
+     "quote": "website quickly for my bakery"
+    },
+    {
+     "kind": "constraint",
+     "status": "confirmed",
+     "label": "Clean, professional look",
+     "quote": "clean and professional"
+    }
+   ],
+   "rejected": [
+    {
+     "reason": "Already found by the rules",
+     "label": "Online ordering page",
+     "quote": "an online ordering page"
+    },
+    {
+     "reason": "Already found by the rules",
+     "label": "Contact form",
+     "quote": "a contact form"
+    },
+    {
+     "reason": "Already found by the rules",
+     "label": "Instagram feed",
+     "quote": "an Instagram feed"
+    },
+    {
+     "reason": "Already found by the rules",
+     "label": "Needed by next month",
+     "quote": "by next month"
+    },
+    {
+     "reason": "Already found by the rules",
+     "label": "Budget is limited",
+     "quote": "my budget is not very high"
+    },
+    {
+     "reason": "Already found by the rules",
+     "label": "Style reference: Blue Bottle Coffee",
+     "quote": "Something like the Blue Bottle Coffee site"
+    },
+    {
+     "reason": "Already found by the rules",
+     "label": "Speed prioritised",
+     "quote": "quickly"
+    }
+   ]
+  },
+  {
+   "n": "02",
+   "accepted": [
+    {
+     "kind": "goal",
+     "status": "confirmed",
+     "label": "Member app for a small gym",
+     "quote": "we run a small gym and want an app for our members"
+    },
+    {
+     "kind": "constraint",
+     "status": "confirmed",
+     "label": "iOS and Android",
+     "quote": "iOS and Android"
+    }
+   ],
+   "rejected": [
+    {
+     "reason": "Already found by the rules",
+     "label": "Class booking",
+     "quote": "book classes"
+    },
+    {
+     "reason": "Already found by the rules",
+     "label": "Monthly fee payments",
+     "quote": "pay monthly fees"
+    },
+    {
+     "reason": "Already found by the rules",
+     "label": "Reminders",
+     "quote": "get reminders"
+    },
+    {
+     "reason": "Already found by the rules",
+     "label": "User-friendly",
+     "quote": "user-friendly"
+    },
+    {
+     "reason": "Already found by the rules",
+     "label": "Secure",
+     "quote": "secure"
+    },
+    {
+     "reason": "Already found by the rules",
+     "label": "Client supplies logo and photos",
+     "quote": "We have our logo and photos ready"
+    },
+    {
+     "reason": "Already found by the rules",
+     "label": "Launch before 15 March",
+     "quote": "Launch before 15 March"
+    },
+    {
+     "reason": "Already found by the rules",
+     "label": "Budget around ₹80,000",
+     "quote": "Budget around ₹80,000"
+    }
+   ]
+  },
+  {
+   "n": "03",
+   "accepted": [
+    {
+     "kind": "goal",
+     "status": "unclear",
+     "label": "Online presence for unspecified business",
+     "quote": "Need something for my business online"
+    },
+    {
+     "kind": "constraint",
+     "status": "unclear",
+     "label": "Style reference: Airbnb but simpler",
+     "quote": "like Airbnb but simpler"
+    },
+    {
+     "kind": "feature",
+     "status": "unclear",
+     "label": "Many unspecified features",
+     "quote": "lots of features etc"
+    }
+   ],
+   "rejected": [
+    {
+     "reason": "Already found by the rules",
+     "label": "Urgent timeline",
+     "quote": "ASAP"
+    },
+    {
+     "reason": "Already found by the rules",
+     "label": "AI functionality",
+     "quote": "with AI"
+    },
+    {
+     "reason": "Already found by the rules",
+     "label": "Budget unknown, maybe cheap",
+     "quote": "Not sure about budget, maybe cheap"
+    }
+   ]
+  },
+  {
+   "n": "04",
+   "accepted": [
+    {
+     "kind": "audience",
+     "status": "confirmed",
+     "label": "Dental clinic with three branches",
+     "quote": "dental clinic with three branches"
+    },
+    {
+     "kind": "feature",
+     "status": "confirmed",
+     "label": "Patients view reports online",
+     "quote": "Patients should be able to see their reports online"
+    },
+    {
+     "kind": "feature",
+     "status": "confirmed",
+     "label": "Daily summary email for front desk",
+     "quote": "the front desk wants a daily summary email"
+    }
+   ],
+   "rejected": [
+    {
+     "reason": "Already found by the rules",
+     "label": "GDPR-friendly",
+     "quote": "GDPR friendly"
+    },
+    {
+     "reason": "Duplicate of another AI point",
+     "label": "Sensitive health data handling",
+     "quote": "their reports"
+    },
+    {
+     "reason": "Already found by the rules",
+     "label": "Launch before 15 March",
+     "quote": "Launch before 15 March"
+    }
+   ]
+  },
+  {
+   "n": "05",
+   "accepted": [
+    {
+     "kind": "goal",
+     "status": "confirmed",
+     "label": "Redesign old company website",
+     "quote": "redesign our old company website"
+    },
+    {
+     "kind": "risk",
+     "status": "confirmed",
+     "label": "Current site slow",
+     "quote": "The current one is slow"
+    },
+    {
+     "kind": "goal",
+     "status": "unclear",
+     "label": "Look better than competitors",
+     "quote": "Our competitors look so much better"
+    },
+    {
+     "kind": "feature",
+     "status": "unclear",
+     "label": "Content migration, ~200 pages",
+     "quote": "probably 200 pages"
+    },
+    {
+     "kind": "responsibility",
+     "status": "unclear",
+     "label": "Who moves the content",
+     "quote": "content that needs to be moved over"
+    },
+    {
+     "kind": "constraint",
+     "status": "confirmed",
+     "label": "Preserve Google rankings",
+     "quote": "Don't want to lose our Google rankings"
+    }
+   ],
+   "rejected": [
+    {
+     "reason": "Already found by the rules",
+     "label": "Must work on phones",
+     "quote": "doesn't work on phones"
+    }
+   ]
+  },
+  {
+   "n": "06",
+   "accepted": [
+    {
+     "kind": "goal",
+     "status": "confirmed",
+     "label": "Logo for urban gardening podcast",
+     "quote": "logo for my podcast about urban gardening"
+    },
+    {
+     "kind": "constraint",
+     "status": "confirmed",
+     "label": "Earthy, not too corporate",
+     "quote": "Something earthy, not too corporate"
+    },
+    {
+     "kind": "constraint",
+     "status": "confirmed",
+     "label": "Used on Spotify and Instagram",
+     "quote": "Spotify and Instagram"
+    },
+    {
+     "kind": "risk",
+     "status": "unclear",
+     "label": "Possible future merchandise use",
+     "quote": "maybe on t-shirts later"
+    }
+   ],
+   "rejected": []
+  },
+  {
+   "n": "07",
+   "accepted": [
+    {
+     "kind": "goal",
+     "status": "confirmed",
+     "label": "Booking system for yoga studio",
+     "quote": "booking system for my yoga studio"
+    },
+    {
+     "kind": "feature",
+     "status": "confirmed",
+     "label": "Pick a class",
+     "quote": "pick a class"
+    },
+    {
+     "kind": "feature",
+     "status": "confirmed",
+     "label": "Booking confirmation",
+     "quote": "get a confirmation"
+    },
+    {
+     "kind": "feature",
+     "status": "confirmed",
+     "label": "Teacher attendee list",
+     "quote": "Teachers need to see who is coming"
+    },
+    {
+     "kind": "constraint",
+     "status": "confirmed",
+     "label": "Use existing Stripe account",
+     "quote": "We use Stripe already"
+    }
+   ],
+   "rejected": [
+    {
+     "reason": "Already found by the rules",
+     "label": "Online payment",
+     "quote": "pay online"
+    }
+   ]
+  },
+  {
+   "n": "08",
+   "accepted": [
+    {
+     "kind": "goal",
+     "status": "confirmed",
+     "label": "Mobile game like Flappy Bird with mascot",
+     "quote": "mobile game like Flappy Bird but with our mascot"
+    },
+    {
+     "kind": "constraint",
+     "status": "confirmed",
+     "label": "Works offline",
+     "quote": "Needs to work offline"
+    },
+    {
+     "kind": "audience",
+     "status": "confirmed",
+     "label": "Kids aged 6 to 10",
+     "quote": "Kids aged 6 to 10"
+    },
+    {
+     "kind": "constraint",
+     "status": "confirmed",
+     "label": "Safe: no ads, no chat",
+     "quote": "no ads and no chat"
+    }
+   ],
+   "rejected": [
+    {
+     "reason": "Duplicate of another AI point",
+     "label": "Mascot artwork supply",
+     "quote": "our mascot"
+    },
+    {
+     "reason": "Duplicate of another AI point",
+     "label": "Platform not stated",
+     "quote": "mobile game"
+    }
+   ]
+  },
+  {
+   "n": "09",
+   "accepted": [
+    {
+     "kind": "goal",
+     "status": "confirmed",
+     "label": "Wedding guest website",
+     "quote": "small website for guests"
+    },
+    {
+     "kind": "feature",
+     "status": "confirmed",
+     "label": "Schedule",
+     "quote": "the schedule"
+    },
+    {
+     "kind": "feature",
+     "status": "confirmed",
+     "label": "Directions",
+     "quote": "directions"
+    },
+    {
+     "kind": "feature",
+     "status": "confirmed",
+     "label": "RSVP form",
+     "quote": "an RSVP form"
+    },
+    {
+     "kind": "responsibility",
+     "status": "unclear",
+     "label": "Who provides Hindi content",
+     "quote": "Both families speak different languages"
+    }
+   ],
+   "rejected": [
+    {
+     "reason": "Already found by the rules",
+     "label": "Wedding on 12 December",
+     "quote": "12 December"
+    },
+    {
+     "reason": "Already found by the rules",
+     "label": "English and Hindi",
+     "quote": "English and Hindi"
+    }
+   ]
+  },
+  {
+   "n": "10",
+   "accepted": [
+    {
+     "kind": "goal",
+     "status": "confirmed",
+     "label": "Product descriptions for 40 items",
+     "quote": "product descriptions for 40 items"
+    },
+    {
+     "kind": "constraint",
+     "status": "confirmed",
+     "label": "50 words each",
+     "quote": "50 words each"
+    },
+    {
+     "kind": "responsibility",
+     "status": "confirmed",
+     "label": "Items listed in attached sheet",
+     "quote": "Items are in the attached sheet"
+    }
+   ],
+   "rejected": [
+    {
+     "reason": "Already found by the rules",
+     "label": "Friendly tone",
+     "quote": "Friendly tone"
+    },
+    {
+     "reason": "Already found by the rules",
+     "label": "SEO optimised",
+     "quote": "SEO optimised"
+    },
+    {
+     "reason": "Already found by the rules",
+     "label": "Due end of month",
+     "quote": "by end of the month"
+    }
+   ]
+  },
+  {
+   "n": "11",
+   "accepted": [
+    {
+     "kind": "goal",
+     "status": "confirmed",
+     "label": "Internal sales-by-region dashboard",
+     "quote": "internal dashboard where managers can see sales by region"
+    },
+    {
+     "kind": "constraint",
+     "status": "confirmed",
+     "label": "Data currently from Excel",
+     "quote": "Data comes from our Excel files at the moment"
+    },
+    {
+     "kind": "risk",
+     "status": "confirmed",
+     "label": "Later move to SAP",
+     "quote": "later from SAP"
+    },
+    {
+     "kind": "constraint",
+     "status": "confirmed",
+     "label": "Manager-only access",
+     "quote": "Only managers should see it"
+    },
+    {
+     "kind": "constraint",
+     "status": "confirmed",
+     "label": "Fast with 5 years of data",
+     "quote": "Must load fast even with 5 years of data"
+    }
+   ],
+   "rejected": [
+    {
+     "reason": "Duplicate of another AI point",
+     "label": "Excel update process unclear",
+     "quote": "Excel files"
+    }
+   ]
+  },
+  {
+   "n": "12",
+   "accepted": [
+    {
+     "kind": "goal",
+     "status": "confirmed",
+     "label": "Own online shop for handmade candles",
+     "quote": "handmade candles on Instagram and want my own online shop"
+    },
+    {
+     "kind": "feature",
+     "status": "confirmed",
+     "label": "UPI and card payments",
+     "quote": "pay with UPI and cards"
+    },
+    {
+     "kind": "constraint",
+     "status": "confirmed",
+     "label": "Ships across India",
+     "quote": "I ship across India"
+    },
+    {
+     "kind": "responsibility",
+     "status": "confirmed",
+     "label": "Client needs hosting handled",
+     "quote": "I don't know anything about hosting"
+    }
+   ],
+   "rejected": [
+    {
+     "reason": "Duplicate of another AI point",
+     "label": "Shipping rates and logistics unspecified",
+     "quote": "I ship across India"
+    }
+   ]
+  },
+  {
+   "n": "13",
+   "accepted": [
+    {
+     "kind": "goal",
+     "status": "confirmed",
+     "label": "Crop watering advice app for farmers",
+     "quote": "help farmers know when to water their crops using weather data"
+    },
+    {
+     "kind": "constraint",
+     "status": "confirmed",
+     "label": "Poor internet",
+     "quote": "poor internet"
+    },
+    {
+     "kind": "constraint",
+     "status": "confirmed",
+     "label": "Low-end phones",
+     "quote": "low-end phones"
+    },
+    {
+     "kind": "constraint",
+     "status": "confirmed",
+     "label": "Marathi and Hindi support",
+     "quote": "Marathi and Hindi support is a must"
+    },
+    {
+     "kind": "date",
+     "status": "confirmed",
+     "label": "Grant deadline 30 April",
+     "quote": "Government grant deadline is 30 April"
+    }
+   ],
+   "rejected": [
+    {
+     "reason": "Duplicate of another AI point",
+     "label": "Weather data source unspecified",
+     "quote": "using weather data"
+    },
+    {
+     "reason": "Duplicate of another AI point",
+     "label": "Offline use likely needed",
+     "quote": "Many users have poor internet"
+    }
+   ]
+  },
+  {
+   "n": "14",
+   "accepted": [
+    {
+     "kind": "goal",
+     "status": "confirmed",
+     "label": "Fix WooCommerce checkout",
+     "quote": "Fix the checkout on our WooCommerce store"
+    },
+    {
+     "kind": "risk",
+     "status": "confirmed",
+     "label": "Payment succeeds but order missing",
+     "quote": "the payment goes through but the order doesn't show up"
+    },
+    {
+     "kind": "risk",
+     "status": "confirmed",
+     "label": "Intermittent issue",
+     "quote": "Sometimes"
+    },
+    {
+     "kind": "risk",
+     "status": "confirmed",
+     "label": "Started after plugin update",
+     "quote": "It started after we updated a plugin last week"
+    },
+    {
+     "kind": "risk",
+     "status": "unclear",
+     "label": "Customers already complaining",
+     "quote": "customers complain"
+    }
+   ],
+   "rejected": []
+  },
+  {
+   "n": "15",
+   "accepted": [
+    {
+     "kind": "goal",
+     "status": "confirmed",
+     "label": "Investor deck for Series A",
+     "quote": "investor deck for our fintech startup"
+    },
+    {
+     "kind": "constraint",
+     "status": "confirmed",
+     "label": "10 slides",
+     "quote": "10 slide"
+    },
+    {
+     "kind": "goal",
+     "status": "confirmed",
+     "label": "Raising a Series A",
+     "quote": "raising a Series A"
+    },
+    {
+     "kind": "constraint",
+     "status": "unclear",
+     "label": "Needs premium look",
+     "quote": "Needs to look premium"
+    }
+   ],
+   "rejected": [
+    {
+     "reason": "Already found by the rules",
+     "label": "Client sends the numbers",
+     "quote": "I'll send the numbers"
+    },
+    {
+     "reason": "Duplicate of another AI point",
+     "label": "No deadline given",
+     "quote": "raising a Series A"
+    }
+   ]
+  },
+  {
+   "n": "16",
+   "accepted": [
+    {
+     "kind": "goal",
+     "status": "confirmed",
+     "label": "Assignment upload and grading portal",
+     "quote": "portal for students to upload assignments"
+    },
+    {
+     "kind": "feature",
+     "status": "confirmed",
+     "label": "Teachers grade and comment",
+     "quote": "teachers to grade them and leave comments"
+    },
+    {
+     "kind": "constraint",
+     "status": "confirmed",
+     "label": "Google account login",
+     "quote": "The college uses Google accounts"
+    },
+    {
+     "kind": "audience",
+     "status": "confirmed",
+     "label": "About 3000 students",
+     "quote": "About 3000 students"
+    },
+    {
+     "kind": "date",
+     "status": "confirmed",
+     "label": "Ready for July semester",
+     "quote": "ready for the new semester in July"
+    }
+   ],
+   "rejected": [
+    {
+     "reason": "Duplicate of another AI point",
+     "label": "Integration with existing college systems",
+     "quote": "The college uses Google accounts"
+    }
+   ]
+  },
+  {
+   "n": "17",
+   "accepted": [
+    {
+     "kind": "goal",
+     "status": "confirmed",
+     "label": "Webinar landing page",
+     "quote": "landing page for my webinar"
+    },
+    {
+     "kind": "feature",
+     "status": "confirmed",
+     "label": "Name and email signup",
+     "quote": "Name, email"
+    },
+    {
+     "kind": "feature",
+     "status": "confirmed",
+     "label": "Countdown timer",
+     "quote": "a countdown timer"
+    },
+    {
+     "kind": "feature",
+     "status": "confirmed",
+     "label": "Mailchimp integration",
+     "quote": "connect to Mailchimp"
+    },
+    {
+     "kind": "constraint",
+     "status": "confirmed",
+     "label": "Scope limited to these items",
+     "quote": "That's it"
+    }
+   ],
+   "rejected": [
+    {
+     "reason": "Already found by the rules",
+     "label": "Webinar next Thursday",
+     "quote": "next Thursday"
+    }
+   ]
+  },
+  {
+   "n": "18",
+   "accepted": [
+    {
+     "kind": "goal",
+     "status": "confirmed",
+     "label": "Digital loyalty replacing paper cards",
+     "quote": "replace our paper loyalty cards with something digital"
+    },
+    {
+     "kind": "feature",
+     "status": "confirmed",
+     "label": "Earn points per purchase",
+     "quote": "earn points per purchase"
+    },
+    {
+     "kind": "feature",
+     "status": "confirmed",
+     "label": "Redeem points",
+     "quote": "redeem them"
+    },
+    {
+     "kind": "feature",
+     "status": "confirmed",
+     "label": "Staff scan QR at till",
+     "quote": "Staff will scan a QR code at the till"
+    },
+    {
+     "kind": "audience",
+     "status": "confirmed",
+     "label": "14 outlets",
+     "quote": "14 outlets"
+    }
+   ],
+   "rejected": [
+    {
+     "reason": "Duplicate of another AI point",
+     "label": "POS integration unknown",
+     "quote": "at the till"
+    }
+   ]
+  },
+  {
+   "n": "19",
+   "accepted": [
+    {
+     "kind": "goal",
+     "status": "confirmed",
+     "label": "Website support chatbot",
+     "quote": "chatbot for my website"
+    },
+    {
+     "kind": "feature",
+     "status": "confirmed",
+     "label": "Answers shipping and returns questions",
+     "quote": "answers customer questions about shipping and returns"
+    },
+    {
+     "kind": "feature",
+     "status": "confirmed",
+     "label": "Hand over to human",
+     "quote": "hand over to a human when it can't help"
+    },
+    {
+     "kind": "constraint",
+     "status": "confirmed",
+     "label": "Uses Zendesk",
+     "quote": "We use Zendesk"
+    }
+   ],
+   "rejected": [
+    {
+     "reason": "Duplicate of another AI point",
+     "label": "Knowledge source unclear",
+     "quote": "shipping and returns"
+    }
+   ]
+  },
+  {
+   "n": "20",
+   "accepted": [
+    {
+     "kind": "goal",
+     "status": "confirmed",
+     "label": "Edit 3 minute product explainer video",
+     "quote": "3 minute product explainer"
+    },
+    {
+     "kind": "responsibility",
+     "status": "confirmed",
+     "label": "Client provides script and footage",
+     "quote": "I have the script and raw footage"
+    },
+    {
+     "kind": "feature",
+     "status": "confirmed",
+     "label": "Subtitles",
+     "quote": "Add subtitles"
+    },
+    {
+     "kind": "feature",
+     "status": "confirmed",
+     "label": "Background music",
+     "quote": "background music"
+    }
+   ],
+   "rejected": [
+    {
+     "reason": "Already found by the rules",
+     "label": "Two rounds of changes",
+     "quote": "Two rounds of changes"
+    },
+    {
+     "reason": "Already found by the rules",
+     "label": "Budget $400",
+     "quote": "Budget $400"
+    },
+    {
+     "reason": "Duplicate of another AI point",
+     "label": "Music licensing source",
+     "quote": "background music"
+    }
+   ]
+  },
+  {
+   "n": "21",
+   "accepted": [
+    {
+     "kind": "goal",
+     "status": "confirmed",
+     "label": "NGO donation website",
+     "quote": "donation website"
+    },
+    {
+     "kind": "feature",
+     "status": "confirmed",
+     "label": "Automatic tax receipts",
+     "quote": "get a tax receipt automatically"
+    },
+    {
+     "kind": "feature",
+     "status": "confirmed",
+     "label": "Live counter of people helped",
+     "quote": "live counter"
+    },
+    {
+     "kind": "constraint",
+     "status": "confirmed",
+     "label": "UK-registered NGO",
+     "quote": "registered in the UK"
+    },
+    {
+     "kind": "audience",
+     "status": "confirmed",
+     "label": "International donors",
+     "quote": "donors come from everywhere"
+    },
+    {
+     "kind": "risk",
+     "status": "unclear",
+     "label": "Counter data source",
+     "quote": "how many people we helped this year"
+    }
+   ],
+   "rejected": [
+    {
+     "reason": "Duplicate of another AI point",
+     "label": "Multi-currency and tax rules",
+     "quote": "donors come from everywhere"
+    }
+   ]
+  },
+  {
+   "n": "22",
+   "accepted": [
+    {
+     "kind": "goal",
+     "status": "confirmed",
+     "label": "Used car price comparison tool",
+     "quote": "price comparison tool for used cars"
+    },
+    {
+     "kind": "feature",
+     "status": "confirmed",
+     "label": "Pull listings from several sites",
+     "quote": "pull listings from several websites"
+    },
+    {
+     "kind": "feature",
+     "status": "confirmed",
+     "label": "Price/listing alerts",
+     "quote": "set alerts"
+    },
+    {
+     "kind": "feature",
+     "status": "confirmed",
+     "label": "Paid featured listings for sellers",
+     "quote": "Sellers can pay to feature their car"
+    }
+   ],
+   "rejected": [
+    {
+     "reason": "Duplicate of another AI point",
+     "label": "Scraping legality and permission",
+     "quote": "pull listings from several websites"
+    }
+   ]
+  },
+  {
+   "n": "23",
+   "accepted": [
+    {
+     "kind": "audience",
+     "status": "confirmed",
+     "label": "Team of about 12",
+     "quote": "About 12 people on the team"
+    },
+    {
+     "kind": "constraint",
+     "status": "confirmed",
+     "label": "Remote workers in different time zones",
+     "quote": "some work remotely in different time zones"
+    }
+   ],
+   "rejected": [
+    {
+     "reason": "Already found by the rules",
+     "label": "Work-hours tracking and invoicing app",
+     "quote": "track my team's work hours and send invoices to clients"
+    },
+    {
+     "reason": "Already found by the rules",
+     "label": "QuickBooks integration",
+     "quote": "Maybe integrate with QuickBooks"
+    }
+   ]
+  },
+  {
+   "n": "24",
+   "accepted": [
+    {
+     "kind": "goal",
+     "status": "confirmed",
+     "label": "Redesign newsletter template",
+     "quote": "Redo our email newsletter template"
+    },
+    {
+     "kind": "constraint",
+     "status": "confirmed",
+     "label": "Current look outdated",
+     "quote": "It looks old"
+    },
+    {
+     "kind": "constraint",
+     "status": "confirmed",
+     "label": "Works in Outlook and Gmail",
+     "quote": "work in Outlook and Gmail"
+    },
+    {
+     "kind": "constraint",
+     "status": "confirmed",
+     "label": "Mobile-friendly",
+     "quote": "on mobile"
+    },
+    {
+     "kind": "audience",
+     "status": "confirmed",
+     "label": "Weekly to about 20,000 recipients",
+     "quote": "every Friday to about 20,000 people"
+    }
+   ],
+   "rejected": [
+    {
+     "reason": "Already found by the rules",
+     "label": "Email platform unknown",
+     "quote": "email newsletter"
+    }
+   ]
+  },
+  {
+   "n": "25",
+   "accepted": [
+    {
+     "kind": "goal",
+     "status": "confirmed",
+     "label": "Translate user manual German to English and French",
+     "quote": "Translate our user manual from German into English and French"
+    },
+    {
+     "kind": "constraint",
+     "status": "confirmed",
+     "label": "About 60 pages",
+     "quote": "around 60 pages"
+    },
+    {
+     "kind": "constraint",
+     "status": "confirmed",
+     "label": "Technical pump vocabulary",
+     "quote": "Technical vocabulary about industrial pumps"
+    },
+    {
+     "kind": "constraint",
+     "status": "confirmed",
+     "label": "Keep layout and diagrams",
+     "quote": "keep the layout and diagrams"
+    }
+   ],
+   "rejected": [
+    {
+     "reason": "Duplicate of another AI point",
+     "label": "Source file format unknown",
+     "quote": "user manual"
+    }
+   ]
+  },
+  {
+   "n": "26",
+   "accepted": [
+    {
+     "kind": "goal",
+     "status": "confirmed",
+     "label": "Energy drink can packaging design",
+     "quote": "packaging design for the can"
+    },
+    {
+     "kind": "audience",
+     "status": "confirmed",
+     "label": "Young audience",
+     "quote": "Young audience"
+    },
+    {
+     "kind": "constraint",
+     "status": "confirmed",
+     "label": "Bold, unlike red/blue brands",
+     "quote": "bold, nothing like the usual red and blue brands"
+    },
+    {
+     "kind": "constraint",
+     "status": "confirmed",
+     "label": "Include regulatory text",
+     "quote": "Regulatory text must be included"
+    }
+   ],
+   "rejected": [
+    {
+     "reason": "Already found by the rules",
+     "label": "Three social media posts",
+     "quote": "3 social media posts"
+    },
+    {
+     "reason": "Duplicate of another AI point",
+     "label": "Who supplies regulatory copy",
+     "quote": "Regulatory text"
+    }
+   ]
+  },
+  {
+   "n": "27",
+   "accepted": [
+    {
+     "kind": "goal",
+     "status": "confirmed",
+     "label": "Notion-like workspace for consulting team",
+     "quote": "something like Notion for my consulting team"
+    },
+    {
+     "kind": "feature",
+     "status": "confirmed",
+     "label": "Pages",
+     "quote": "Pages"
+    },
+    {
+     "kind": "feature",
+     "status": "confirmed",
+     "label": "Tables",
+     "quote": "tables"
+    },
+    {
+     "kind": "feature",
+     "status": "confirmed",
+     "label": "Sharing",
+     "quote": "sharing"
+    },
+    {
+     "kind": "constraint",
+     "status": "confirmed",
+     "label": "Self-hosted for privacy",
+     "quote": "self-hosted for privacy"
+    },
+    {
+     "kind": "constraint",
+     "status": "confirmed",
+     "label": "Lower cost than Notion",
+     "quote": "hate how expensive Notion is"
+    }
+   ],
+   "rejected": [
+    {
+     "reason": "Already found by the rules",
+     "label": "Comments",
+     "quote": "comments"
+    },
+    {
+     "reason": "Duplicate of another AI point",
+     "label": "Could existing open-source tools suffice",
+     "quote": "something like Notion"
+    }
+   ]
+  },
+  {
+   "n": "28",
+   "accepted": [
+    {
+     "kind": "goal",
+     "status": "confirmed",
+     "label": "Weekly parent progress reports",
+     "quote": "weekly progress report by WhatsApp"
+    },
+    {
+     "kind": "feature",
+     "status": "confirmed",
+     "label": "Teachers enter marks in form",
+     "quote": "Teachers enter marks in a simple form"
+    },
+    {
+     "kind": "audience",
+     "status": "confirmed",
+     "label": "250 students",
+     "quote": "250 students"
+    }
+   ],
+   "rejected": [
+    {
+     "reason": "Already found by the rules",
+     "label": "WhatsApp business API approval",
+     "quote": "by WhatsApp"
+    }
+   ]
+  },
+  {
+   "n": "29",
+   "accepted": [
+    {
+     "kind": "goal",
+     "status": "confirmed",
+     "label": "Speed up website",
+     "quote": "make my website faster"
+    },
+    {
+     "kind": "constraint",
+     "status": "confirmed",
+     "label": "Mobile PageSpeed score is 35",
+     "quote": "35 on mobile"
+    },
+    {
+     "kind": "constraint",
+     "status": "confirmed",
+     "label": "WordPress with Elementor",
+     "quote": "WordPress with Elementor"
+    },
+    {
+     "kind": "risk",
+     "status": "confirmed",
+     "label": "About 20 plugins",
+     "quote": "about 20 plugins"
+    },
+    {
+     "kind": "constraint",
+     "status": "confirmed",
+     "label": "Design must not change",
+     "quote": "I don't want to change the design"
+    }
+   ],
+   "rejected": [
+    {
+     "reason": "Duplicate of another AI point",
+     "label": "Target score not stated",
+     "quote": "make my website faster"
+    }
+   ]
+  },
+  {
+   "n": "30",
+   "accepted": [
+    {
+     "kind": "goal",
+     "status": "confirmed",
+     "label": "Delivery app",
+     "quote": "need app 4 delivery"
+    },
+    {
+     "kind": "feature",
+     "status": "confirmed",
+     "label": "Users place orders",
+     "quote": "users order"
+    },
+    {
+     "kind": "feature",
+     "status": "confirmed",
+     "label": "Rider notification",
+     "quote": "rider gets notif"
+    },
+    {
+     "kind": "feature",
+     "status": "confirmed",
+     "label": "Owner sees orders",
+     "quote": "owner see orders"
+    },
+    {
+     "kind": "feature",
+     "status": "confirmed",
+     "label": "Cash or card payment",
+     "quote": "pay cash or card"
+    },
+    {
+     "kind": "constraint",
+     "status": "confirmed",
+     "label": "Pune",
+     "quote": "city = pune"
+    },
+    {
+     "kind": "feature",
+     "status": "unclear",
+     "label": "Website maybe",
+     "quote": "also website maybe"
+    },
+    {
+     "kind": "constraint",
+     "status": "unclear",
+     "label": "Small budget",
+     "quote": "budget small"
+    },
+    {
+     "kind": "date",
+     "status": "unclear",
+     "label": "Wants it fast",
+     "quote": "fast pls"
+    }
+   ],
+   "rejected": []
+  }
+ ]
+}
